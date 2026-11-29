@@ -28,8 +28,8 @@ to the following terms.
 
 4. THIRD-PARTY COMPONENTS
    The Software includes third-party components distributed under their own
-   licenses (Vortice.Windows - MIT License; .NET Runtime / Windows Forms - MIT
-   License). Those licenses apply to those components; see "About" in the
+   licenses (Vortice.Windows - MIT License; NAudio - MIT License; .NET Runtime /
+   Windows Forms - MIT License). Those licenses apply to those components; see "About" in the
    application. Information about the strip's USB protocol comes from the OpenRGB
    project; no OpenRGB code is included.
 
