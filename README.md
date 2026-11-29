@@ -34,6 +34,7 @@ The controller is detected automatically; size, LED count and firmware version a
 - **Multiple strips / multiple monitors** — each strip is detected automatically and has its own mode, monitor, LED layout and colors; *Identify* makes a strip blink.
 - **Flexible layout** — LEDs on any of the 4 sides (incl. bottom), any start corner and direction; rotated / portrait monitors supported.
 - **Per-app modes** — e.g. a game → Ambilight, everything else → static color.
+- **Music mode** — reacts to the sound playing on the PC (no microphone): pulse, rhythm, spectrum, VU level, wave, ambilight + music; live meter, Bluetooth delay compensation.
 - **Light effects** besides Ambilight — static color, breathing, rainbow wave, rainbow cycle, aurora (3 custom colors); adjustable speed, strips stay in sync.
 - **English / Romanian** interface.
 - Tray app, start with Windows, multi-monitor selection, live stats.
@@ -45,6 +46,7 @@ The strip uses a proprietary HID protocol: `RB` frames (`52 42 len id cmd … su
 ## Third-party components
 
 - [Vortice.Windows](https://github.com/amerkoleci/Vortice.Windows) (Direct3D11, DXGI bindings) — MIT License
+- [NAudio](https://github.com/naudio/NAudio) (WASAPI audio capture) — MIT License
 - .NET Runtime / Windows Forms — MIT License
 
 ## Keywords
